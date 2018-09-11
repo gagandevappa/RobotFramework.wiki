@@ -1,3 +1,3 @@
 Welcome to the RobotFramework wiki!
 
-![](http://robotframework.org/#introduction)
+![alt](http://robotframework.org/#introduction)
